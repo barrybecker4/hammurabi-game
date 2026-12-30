@@ -2,13 +2,22 @@
 
 An old city simulation game that I first saw at a friends house, on his Apple computer, in 1983. Claude helped me recreate it in about an hour.
 
+## Live site
+
+https://barrybecker4.github.io/hammurabi-game/
+
+## Publish
+
+1. One-time: in the repo **Settings → Pages**, set **Source** to **GitHub Actions**.
+2. Open **Actions → "Publish the website" → Run workflow**.
+
 ## To build
 
 `npm run build`
 
-Then /dist will contain the deployable files that can be copied to a website.
+Then `/dist` will contain the deployable files.
 
-# To run locally
+## To run locally
 
 `npm run dev`
 
